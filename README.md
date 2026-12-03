@@ -16,7 +16,7 @@ Gemini 5h 1% · 3h 33m | Week 0% · 6d 22h
 
 ## Requirements
 
-- Hermes Agent with the desktop app (tested on 0.23.5, Windows).
+- Hermes Agent 0.23.5 or newer with the desktop app (tested on 0.23.5, Windows).
 - The [`antigravity-oauth`](https://github.com/neerazz/hermes-antigravity-oauth) provider plugin, signed in. This plugin only *displays* the quota that provider reports; it is the same data as `/usage` and `hermes usage --provider antigravity-oauth`.
 
 ## Install
@@ -52,6 +52,10 @@ The chip calls the gateway's `model.options` method — the same cached usage th
 - No network calls of its own, no subprocesses, no telemetry.
 - Never reads, stores or sends credentials.
 - Stores one preference (show remaining vs used) in plugin storage.
+
+## Credits
+
+The status-bar segment format follows the VS Code *Codex Usage* extension. The data plumbing (`model.options` query, popover bars) is adapted from [Mirinai307/hermes-plugin-model-usage](https://github.com/Mirinai307/hermes-plugin-model-usage) (MIT).
 
 ## License
 
