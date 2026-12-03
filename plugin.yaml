@@ -1,0 +1,5 @@
+name: antigravity-usage
+version: "0.1.0"
+description: "Antigravity plan quota (5h / weekly per model group) in the Hermes Desktop status bar, VS Code Codex-Usage style: `Gemini 5h 1% · 4h 57m | Week 1% · 6d 23h`. Reads the gateway usage cache filled by the antigravity-oauth provider; no network calls of its own."
+author: WaziXuan
+license: MIT
